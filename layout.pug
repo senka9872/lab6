@@ -1,0 +1,28 @@
+doctype html
+html
+    head
+        title To-Do List
+        meta(charset=UTF-8)
+
+        - Підключення стилів Notyf
+        link(rel=stylesheet, href=httpscdn.jsdelivr.netnpmnotyf@3notyf.min.css)
+
+        style.
+            .completed {
+                text-decoration line-through;
+                color green;
+            }
+
+    body
+        header
+            h1 Мій список справ
+
+        main
+            block content
+
+        - Підключення бібліотеки Notyf
+        script(src=httpscdn.jsdelivr.netnpmnotyf@3notyf.min.js)
+
+        - Підключення власного JavaScript-файлу
+        script(src=main.js)
+
